@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>广西专升本练习 · 装备制造大类</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2D5BFF">
+<meta name="description" content="2027 广西专升本刷题站（装备制造大类）：高等数学、英语、机械制图、电工电子技术，错题本、单词本、公式书、考纲全覆盖。">
+<link rel="canonical" href="https://blueevening.github.io/gxzsb-zbzz-2027/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="广西专升本练习 · gxzsb">
+<meta property="og:description" content="2027 广西专升本刷题站（装备制造大类）：高数、英语、机械制图、电工电子技术，错题本、单词本、公式书、考纲全覆盖。">
+<meta property="og:url" content="https://blueevening.github.io/gxzsb-zbzz-2027/">
+<meta property="og:image" content="https://blueevening.github.io/gxzsb-zbzz-2027/icon-512.png">
+<meta name="twitter:card" content="summary">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="专升本">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232D5BFF'/%3E%3Ctext x='12' y='16.5' font-size='13' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E专%3C/text%3E%3C/svg%3E">
+<script>
+/* v2.11.0：正常注册 SW，版本由 sw.js 内部管理（activate 时自动清旧缓存） */
+(function () {
+  try {
+    if ('serviceWorker' in navigator) {
+      var hadController = !!navigator.serviceWorker.controller; // 首次注册为 false，不弹更新提示
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+      // 新版本 SW 安装并接管（skipWaiting+claim）后提示刷新，避免旧页面与新缓存混用
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!hadController) { hadController = true; return; }
+        try {
+          var bar = document.createElement('div');
+          bar.setAttribute('role', 'status');
+          bar.style.cssText = 'position:fixed;left:12px;right:12px;bottom:16px;z-index:10001;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;background:#1F2937;color:#fff;font-size:13px;box-shadow:0 8px 24px rgba(0,0,0,.28);';
+          var txt = document.createElement('span');
+          txt.style.flex = '1';
+          txt.textContent = '发现新版本，刷新后生效';
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = '立即刷新';
+          btn.style.cssText = 'border:0;border-radius:8px;padding:7px 14px;background:#2D5BFF;color:#fff;font-size:13px;font-weight:600;cursor:pointer;';
+          btn.addEventListener('click', function () { location.reload(); });
+          bar.appendChild(txt); bar.appendChild(btn);
+          document.body.appendChild(bar);
+        } catch (e) {}
+      });
+    }
+  } catch (e) {}
+  /* 应用主题：app.js 用 JSON.stringify 存（值形如 "dark" 带引号），
+     这里必须兼容带引号 / 裸字符串两种历史写法，否则深色模式首帧会先闪白 */
+  try {
+    var rawTheme = localStorage.getItem("gxzsb.theme");
+    var themeVal = rawTheme;
+    try { themeVal = JSON.parse(rawTheme); } catch (e2) {}
+    if (themeVal === "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+      var mc = document.querySelector('meta[name="theme-color"]');
+      if (mc) mc.setAttribute("content", "#121212");
+    }
+  } catch (e) {}
+})();
+</script>
+<style>
+/* 关键路径内联：首屏骨架样式，避免 styles.css 加载前的布局跳动（CLS） */
+html,body{margin:0;padding:0;background:#F7F8FA;color:#1A1D26;-webkit-text-size-adjust:100%;overflow-x:hidden}
+[data-theme="dark"] body{background:#121212;color:#E8EAF0}
+#offlineBar{display:none;position:fixed;top:0;left:0;right:0;z-index:999;background:#DC2626;color:#fff;font-size:12px;text-align:center;padding:6px 12px}
+#offlineBar[hidden]{display:none}
+.sync-bar{position:fixed;top:0;left:0;right:0;z-index:49;display:flex;align-items:center;justify-content:center;gap:6px;background:rgba(45,91,255,.08);color:#2D5BFF;font-size:11px;padding:4px 12px}
+[data-theme="dark"] .sync-bar{background:rgba(45,91,255,.15);color:#8FA8FF}
+.sync-bar-dot{width:8px;height:8px;border-radius:50%;background:#2D5BFF;display:inline-block}
+.topbar{position:sticky;top:0;z-index:50;height:56px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#F7F8FA;border-bottom:1px solid #E8EAEE}
+[data-theme="dark"] .topbar{background:#121212;border-color:#2E2E2E}
+.topbar .title{flex:1;min-width:0;font-size:17px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.topbar button{width:44px;height:44px;border-radius:10px;border:1px solid #E8EAEE;background:#fff;color:inherit;font-size:18px;display:grid;place-items:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+/* hidden 必须真的隐藏：上面的 display:grid 会覆盖 UA 的 [hidden]{display:none}，
+   导致首页/「我的」这类不该有返回键的页面一直显示「←」 */
+.topbar button[hidden]{display:none!important}
+[data-theme="dark"] .topbar button{background:#1e1e1e;border-color:#2E2E2E}
+.app-frame{min-height:calc(100vh - 56px)}
+.shell{padding:16px;max-width:860px;margin:0 auto}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:50;height:60px;background:#fff;border-top:1px solid #E8EAEE;display:grid;grid-template-columns:repeat(5,1fr)}
+[data-theme="dark"] .tabbar{background:#1e1e1e;border-color:#2E2E2E}
+.skeleton{height:120px;border-radius:14px;background:#E8EAEE;animation:gxzsbPulse 1.2s infinite}
+.skeleton.sm{height:60px}
+[data-theme="dark"] .skeleton{background:#2E2E2E}
+@keyframes gxzsbPulse{0%,100%{opacity:1}50%{opacity:.5}}
+@media(min-width:1200px){
+  .shell{padding:24px 32px;max-width:100%;margin:0}
+  .tabbar{display:none}
+}
+</style>
+<link rel="stylesheet" href="styles.css?v=1.0.0">
+</head>
+<body>
+  <a class="skip-link" href="#app">跳到主要内容</a>
+  <div id="offlineBar" hidden>📡 离线模式 · 数据存本地，联网后自动同步</div>
+  <div class="sync-bar" id="syncBar"><span class="sync-bar-dot" id="syncBarDot"></span><span id="syncBarText">📱 本地模式 · 进度保存在本机</span></div>
+  <header class="topbar">
+    <button class="back" id="btnBack" type="button" aria-label="返回">←</button>
+    <span class="title" id="pageTitle">广西专升本练习</span>
+    <button class="icon-btn" id="btnSearch" type="button" aria-label="搜索">🔍</button>
+    <button class="icon-btn" id="btnTheme" type="button" aria-label="切换主题">◐</button>
+  </header>
+
+  <div class="app-frame">
+    <nav class="side-nav" id="sideNav" aria-label="主导航"></nav>
+    <main class="shell">
+      <div id="app" tabindex="-1">
+        <div style="padding:16px;display:flex;flex-direction:column;gap:12px">
+          <div class="skeleton"></div>
+          <div class="skeleton sm"></div>
+          <div class="skeleton sm"></div>
+          <p style="text-align:center;color:var(--text-sub,#6B7280);font-size:12px;margin-top:8px">正在加载…</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <nav class="tabbar" id="tabbar" aria-label="底部导航"></nav>
+
+<script>
+/* 跳转主内容：只聚焦主内容，不改 hash（避免触发路由回退到首页） */
+(function () {
+  var sl = document.querySelector('.skip-link');
+  if (sl) sl.addEventListener('click', function (e) {
+    e.preventDefault();
+    var m = document.getElementById('app');
+    if (m) m.focus({ preventScroll: true });
+  });
+})();
+</script>
+<script>
+/* 离线状态提示 + 联网恢复轻提示 */
+(function () {
+  var bar = document.getElementById('offlineBar');
+  function toastRestore() {
+    var t = document.createElement('div');
+    t.textContent = '✅ 网络已恢复，正在同步进度…';
+    t.style.cssText = 'position:fixed;top:32px;left:50%;transform:translateX(-50%);background:#16a34a;color:#fff;padding:8px 16px;border-radius:20px;font-size:13px;z-index:10000;box-shadow:0 4px 12px rgba(0,0,0,.2)';
+    document.body.appendChild(t);
+    setTimeout(function () { t.style.opacity = '0'; t.style.transition = 'opacity .4s'; setTimeout(function () { t.remove(); }, 400); }, 2500);
+  }
+  var wasOffline = false;
+  function sync() {
+    if (bar) bar.hidden = navigator.onLine;
+    if (!navigator.onLine) { wasOffline = true; }
+    else if (wasOffline) { wasOffline = false; toastRestore(); }
+  }
+  window.addEventListener('online', sync);
+  window.addEventListener('offline', sync);
+  sync();
+})();
+</script>
+<script defer src="boot.js?v=1.0.0"></script>
+</body>
+</html>
